@@ -1,0 +1,38 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.stackdump
+
+# Dependencies, build output, and caches
+node_modules/
+dist/
+build/
+target/
+bin/
+obj/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.cache/
+.next/
+coverage/
+.pytest_cache/
